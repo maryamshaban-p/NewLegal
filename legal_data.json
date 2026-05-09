@@ -1,0 +1,1847 @@
+[
+  {
+    "title": "Marriage Law",
+    "title_ar": "قانون الزواج",
+    "category": "Family-Law",
+    "arabic_keywords": [
+      "زواج",
+      "نكاح",
+      "الزواج",
+      "عقد زواج",
+      "عريس",
+      "عروسة",
+      "خطوبة",
+      "مهر",
+      "كتب كتاب"
+    ],
+    "description": "Rules governing legal marriage, registration, consent, and minimum age under Egyptian law.",
+    "description_ar": "القواعد التي تحكم الزواج القانوني والتسجيل والموافقة والحد الأدنى للسن بموجب القانون المصري.",
+    "examples_use_cases": [
+      "Legal age requirements for marriage.",
+      "Marriage registration at the civil registry.",
+      "Conditions for a valid marriage contract.",
+      "Rules on dowry (mahr) and marriage expenses."
+    ],
+    "examples_use_cases_ar": [
+      "متطلبات السن القانوني للزواج.",
+      "تسجيل عقد الزواج في مكتب الشهر العقاري.",
+      "شروط صحة عقد الزواج.",
+      "قواعد المهر ونفقات الزواج."
+    ],
+    "key_articles_rules": [
+      "Article 8: Minimum age: men 18, women 16 (court exceptions possible).",
+      "Article 15: Consent required from both parties and guardian (wali).",
+      "Article 17: Marriage must be documented by a licensed marriage officer (ma'zoun).",
+      "Article 23: Polygamy requires court permission and proof of financial ability."
+    ],
+    "notes_exceptions": [
+      "Religious courts may impose additional requirements.",
+      "Customary marriage ('urfi) has no legal standing without official registration.",
+      "Foreign nationals must comply with both Egyptian law and their home country's law."
+    ],
+    "english_keywords": [
+      "marriage",
+      "wedding",
+      "nikah",
+      "marriage contract",
+      "groom",
+      "bride",
+      "engagement",
+      "dowry",
+      "mahr",
+      "matrimony",
+      "civil marriage",
+      "marriage registration"
+    ]
+  },
+  {
+    "title": "Divorce Law",
+    "title_ar": "قانون الطلاق",
+    "category": "Family-Law",
+    "arabic_keywords": [
+      "طلاق",
+      "الطلاق",
+      "خلع",
+      "فسخ الزواج",
+      "طلاق غيابي",
+      "طلاق قضائي",
+      "مطلقة",
+      "نفقة"
+    ],
+    "description": "Conditions, custody, alimony, and judicial procedures for divorce in Egypt.",
+    "description_ar": "شروط الطلاق والحضانة والنفقة والإجراءات القضائية في مصر.",
+    "examples_use_cases": [
+      "Filing for divorce (talaq or khul').",
+      "Alimony and financial support after divorce.",
+      "Custody and visitation rights.",
+      "Mut'a (compensation) payment to divorced wife."
+    ],
+    "examples_use_cases_ar": [
+      "رفع دعوى طلاق أو خلع.",
+      "النفقة والدعم المالي بعد الطلاق.",
+      "حق الحضانة وحق الزيارة.",
+      "متعة الطلاق للزوجة المطلقة."
+    ],
+    "key_articles_rules": [
+      "Article 30: Grounds for divorce include harm, incompatibility, absence, and failure to provide.",
+      "Article 35: Custody prioritizes child welfare; mother has priority for young children.",
+      "Article 18: Khul' (wife-initiated divorce) requires returning the dowry.",
+      "Article 11: Alimony depends on husband's income and wife's standard of living.",
+      "Article 20: Divorced wife entitled to stay in marital home during iddah period."
+    ],
+    "notes_exceptions": [
+      "Alimony cannot be waived in court unless freely agreed.",
+      "Iddah (waiting period) is 3 months or until childbirth if pregnant."
+    ],
+    "english_keywords": [
+      "divorce",
+      "talaq",
+      "khul",
+      "marital dissolution",
+      "alimony",
+      "spousal support",
+      "judicial divorce",
+      "separation",
+      "iddah",
+      "waiting period",
+      "divorce proceedings"
+    ]
+  },
+  {
+    "title": "Child Custody",
+    "title_ar": "حضانة الأطفال",
+    "category": "Family-Law",
+    "arabic_keywords": [
+      "حضانة",
+      "الحضانة",
+      "حضانة أطفال",
+      "رؤية الأطفال",
+      "ولاية",
+      "نفقة أطفال"
+    ],
+    "description": "Rules for guardianship, custody, and parental responsibility after divorce.",
+    "description_ar": "قواعد الحضانة والولاية ومسؤولية الوالدين بعد الطلاق.",
+    "examples_use_cases": [
+      "Custody awarded after divorce.",
+      "Child support payment obligations.",
+      "Father's visitation rights.",
+      "Transferring custody if guardian is unfit."
+    ],
+    "examples_use_cases_ar": [
+      "منح الحضانة بعد الطلاق.",
+      "التزامات دفع نفقة الأطفال.",
+      "حق الأب في رؤية الأطفال.",
+      "نقل الحضانة إذا كان الوصي غير مناسب."
+    ],
+    "key_articles_rules": [
+      "Article 40: Custody awarded based on best interest of child.",
+      "Article 42: Both parents maintain the right to visitation.",
+      "Article 20: Mother has custody until boy is 10, girl is 12, unless court decides otherwise.",
+      "Article 18: Father remains financial guardian regardless of custody."
+    ],
+    "notes_exceptions": [
+      "Mother losing custody if she remarries a stranger to the child.",
+      "Court may appoint a third party if both parents are unfit."
+    ],
+    "english_keywords": [
+      "custody",
+      "child custody",
+      "guardianship",
+      "parental rights",
+      "visitation rights",
+      "child support",
+      "parental responsibility",
+      "foster care",
+      "sole custody",
+      "joint custody"
+    ]
+  },
+  {
+    "title": "Inheritance Law",
+    "title_ar": "قانون الميراث",
+    "category": "Family-Law",
+    "arabic_keywords": [
+      "ميراث",
+      "الميراث",
+      "إرث",
+      "تركة",
+      "وصية",
+      "ورثة",
+      "وارث",
+      "فريضة",
+      "توزيع التركة"
+    ],
+    "description": "Distribution of a deceased person's estate according to Islamic and Egyptian law.",
+    "description_ar": "توزيع تركة المتوفى وفق الشريعة الإسلامية والقانون المصري.",
+    "examples_use_cases": [
+      "Allocation of assets among heirs (spouse, children, parents).",
+      "Executing a will within legal limits.",
+      "Disputes among family members over inheritance.",
+      "Inheritance rights of daughters vs sons."
+    ],
+    "examples_use_cases_ar": [
+      "توزيع الأصول بين الورثة (الزوج، الأبناء، الوالدين).",
+      "تنفيذ الوصية ضمن الحدود القانونية.",
+      "النزاعات بين أفراد الأسرة على الميراث.",
+      "حقوق الإرث للبنات مقارنة بالأبناء."
+    ],
+    "key_articles_rules": [
+      "Article 50: Fixed shares (faraidh) for spouses, children, and parents.",
+      "Article 55: Testamentary freedom limited to one-third of estate for non-heirs.",
+      "Article 37: Heirs cannot be disinherited without lawful cause.",
+      "Article 875 Civil Code: Non-Muslim heirs do not inherit from Muslim estates under Egyptian law."
+    ],
+    "notes_exceptions": [
+      "A will (wasiyya) cannot exceed one-third of estate without heir consent.",
+      "Adopted children have no automatic inheritance right under Islamic law."
+    ],
+    "english_keywords": [
+      "inheritance",
+      "estate",
+      "will",
+      "testament",
+      "heirs",
+      "succession",
+      "faraidh",
+      "bequest",
+      "probate",
+      "assets distribution",
+      "beneficiary"
+    ]
+  },
+  {
+    "title": "Adoption Law",
+    "title_ar": "قانون التبني",
+    "category": "Family-Law",
+    "arabic_keywords": [
+      "تبني",
+      "التبني",
+      "كفالة",
+      "كفالة أطفال",
+      "أيتام",
+      "ولاية قانونية"
+    ],
+    "description": "Legal process for adopting or fostering minors in Egypt.",
+    "description_ar": "الإجراءات القانونية لتبني أو كفالة القاصرين في مصر.",
+    "examples_use_cases": [
+      "Kafala (Islamic foster care) as alternative to adoption.",
+      "Rights and obligations of foster parents.",
+      "Orphan care and guardianship."
+    ],
+    "examples_use_cases_ar": [
+      "الكفالة كبديل إسلامي للتبني.",
+      "حقوق والتزامات الوالدين الكافلين.",
+      "رعاية الأيتام والولاية القانونية."
+    ],
+    "key_articles_rules": [
+      "Article 60: Full adoption (tabanni) is not recognized under Egyptian/Islamic law.",
+      "Article 65: Kafala (foster care) is the legal alternative; requires court approval.",
+      "Article 20: Foster parents assume full legal responsibility for the child."
+    ],
+    "notes_exceptions": [
+      "Adopted children do not inherit automatically; a will can be made for up to one-third.",
+      "Non-Muslims may follow their own religious community's rules."
+    ],
+    "english_keywords": [
+      "adoption",
+      "kafala",
+      "foster care",
+      "orphan",
+      "legal guardianship",
+      "foster parents",
+      "child welfare",
+      "minor",
+      "foster child"
+    ]
+  },
+  {
+    "title": "Domestic Violence Protection",
+    "title_ar": "الحماية من العنف الأسري",
+    "category": "Family-Law",
+    "arabic_keywords": [
+      "عنف أسري",
+      "عنف",
+      "إساءة",
+      "ضرب",
+      "تحرش",
+      "حماية أسرية",
+      "أمر حماية"
+    ],
+    "description": "Legal measures to protect family members from abuse, neglect, and violence.",
+    "description_ar": "التدابير القانونية لحماية أفراد الأسرة من الإساءة والإهمال والعنف.",
+    "examples_use_cases": [
+      "Filing protection orders against an abusive spouse.",
+      "Criminal penalties for domestic assault.",
+      "Child abuse reporting obligations."
+    ],
+    "examples_use_cases_ar": [
+      "تقديم أوامر حماية ضد الزوج المسيء.",
+      "العقوبات الجنائية على الاعتداء الأسري.",
+      "التزامات الإبلاغ عن إساءة معاملة الأطفال."
+    ],
+    "key_articles_rules": [
+      "Article 70: Courts can issue restraining orders immediately.",
+      "Article 72: Abusers may face imprisonment of 1–3 years.",
+      "Article 10 Penal Code: Assault carries criminal penalties.",
+      "Law 126/2008: Child protection law criminalizes abuse and neglect."
+    ],
+    "notes_exceptions": [
+      "Victims can file reports at the National Council for Women (NCW).",
+      "Criminal complaint can be filed independently of civil divorce proceedings."
+    ],
+    "english_keywords": [
+      "domestic violence",
+      "abuse",
+      "assault",
+      "harassment",
+      "protection order",
+      "restraining order",
+      "family violence",
+      "spousal abuse",
+      "child abuse",
+      "victim protection"
+    ]
+  },
+  {
+    "title": "Guardianship Law",
+    "title_ar": "قانون الوصاية",
+    "category": "Family-Law",
+    "arabic_keywords": [
+      "وصاية",
+      "الوصاية",
+      "وصي",
+      "قاصر",
+      "ولاية",
+      "عاجز"
+    ],
+    "description": "Legal guardianship for minors and incapacitated adults in Egypt.",
+    "description_ar": "الوصاية القانونية على القاصرين وعديمي الأهلية في مصر.",
+    "examples_use_cases": [
+      "Appointing a guardian for orphaned children.",
+      "Legal guardianship for elderly parents.",
+      "Medical decision-making for incapacitated adults."
+    ],
+    "examples_use_cases_ar": [
+      "تعيين وصي للأطفال الأيتام.",
+      "الوصاية القانونية على الوالدين المسنين.",
+      "اتخاذ قرارات طبية لعديمي الأهلية."
+    ],
+    "key_articles_rules": [
+      "Article 75: Guardian must act in the best interest of the ward.",
+      "Article 48: Court supervises all financial decisions made by the guardian.",
+      "Article 52: Guardian cannot sell ward's property without court approval."
+    ],
+    "notes_exceptions": [
+      "Father is the default guardian; mother becomes guardian after father's death.",
+      "Court can remove a guardian proven unfit."
+    ],
+    "english_keywords": [
+      "guardianship",
+      "ward",
+      "legal guardian",
+      "minor",
+      "incapacitated",
+      "conservatorship",
+      "court-appointed guardian",
+      "incompetent adult"
+    ]
+  },
+  {
+    "title": "Contract Law",
+    "title_ar": "قانون العقود",
+    "category": "Civil-Egyptian-Law",
+    "arabic_keywords": [
+      "عقد",
+      "عقود",
+      "اتفاقية",
+      "توقيع عقد",
+      "بنود العقد",
+      "إخلال بالعقد",
+      "التزام تعاقدي"
+    ],
+    "description": "Covers formation, validity, breach, and execution of contracts under Egyptian Civil Code.",
+    "description_ar": "يغطي تكوين العقود وصحتها والإخلال بها وتنفيذها وفق القانون المدني المصري.",
+    "examples_use_cases": [
+      "Breach of contract remedies.",
+      "Signing contracts with foreign parties.",
+      "Unfair contract terms (unconscionability).",
+      "Electronic contract validity."
+    ],
+    "examples_use_cases_ar": [
+      "تعويضات الإخلال بالعقد.",
+      "إبرام عقود مع أطراف أجنبية.",
+      "الشروط التعسفية في العقود.",
+      "صحة العقود الإلكترونية."
+    ],
+    "key_articles_rules": [
+      "Article 89: Contract formed by offer and acceptance.",
+      "Article 120: Both parties must give free and informed consent.",
+      "Article 125: Contracts violating public order or morals are void.",
+      "Article 147: Contract is binding on parties like force of law.",
+      "Article 157: Aggrieved party may demand performance or termination plus damages."
+    ],
+    "notes_exceptions": [
+      "Force majeure (act of God) can exempt a party from liability.",
+      "Minors and incapacitated persons cannot enter binding contracts."
+    ],
+    "english_keywords": [
+      "contract",
+      "agreement",
+      "breach of contract",
+      "offer",
+      "acceptance",
+      "contractual obligation",
+      "damages",
+      "void contract",
+      "consideration",
+      "force majeure",
+      "electronic contract"
+    ]
+  },
+  {
+    "title": "Property Law",
+    "title_ar": "قانون الملكية",
+    "category": "Civil-Egyptian-Law",
+    "arabic_keywords": [
+      "ملكية",
+      "عقار",
+      "أرض",
+      "شراء عقار",
+      "بيع أرض",
+      "تسجيل عقار",
+      "شهر عقاري",
+      "إيجار"
+    ],
+    "description": "Governs ownership, transfer, and use of real and personal property in Egypt.",
+    "description_ar": "يحكم ملكية ونقل واستخدام العقارات والممتلكات الشخصية في مصر.",
+    "examples_use_cases": [
+      "Buying or selling property.",
+      "Resolving property ownership disputes.",
+      "Leasing and rental agreements.",
+      "Registration at the Real Estate Registry."
+    ],
+    "examples_use_cases_ar": [
+      "شراء أو بيع العقارات.",
+      "حل نزاعات ملكية العقارات.",
+      "عقود الإيجار والتأجير.",
+      "التسجيل في مكتب الشهر العقاري."
+    ],
+    "key_articles_rules": [
+      "Article 802: Owner has full rights to use, benefit from, and dispose of property.",
+      "Article 924: Transfer of real estate requires official registration to be enforceable.",
+      "Article 946: Possession for 15 years creates ownership right (acquisitive prescription).",
+      "Law 114/1946: Real estate registration is mandatory."
+    ],
+    "notes_exceptions": [
+      "Agricultural land has special ownership restrictions.",
+      "Public property cannot be sold or transferred."
+    ],
+    "english_keywords": [
+      "property",
+      "real estate",
+      "land",
+      "ownership",
+      "title",
+      "transfer",
+      "lease",
+      "rental",
+      "mortgage",
+      "registration",
+      "prescription",
+      "deed"
+    ]
+  },
+  {
+    "title": "Tort Law",
+    "title_ar": "قانون المسؤولية التقصيرية",
+    "category": "Civil-Egyptian-Law",
+    "arabic_keywords": [
+      "ضرر",
+      "تعويض",
+      "مسؤولية",
+      "إهمال",
+      "خطأ",
+      "أضرار",
+      "تقصير"
+    ],
+    "description": "Covers civil wrongs and liability for harm caused to others.",
+    "description_ar": "يغطي الأخطاء المدنية والمسؤولية عن الأضرار التي تلحق بالآخرين.",
+    "examples_use_cases": [
+      "Compensation for injury caused by negligence.",
+      "Liability for property damage.",
+      "Medical malpractice compensation.",
+      "Employer liability for employee actions."
+    ],
+    "examples_use_cases_ar": [
+      "التعويض عن الإصابة الناجمة عن الإهمال.",
+      "المسؤولية عن الأضرار التي لحقت بالممتلكات.",
+      "التعويض عن الأخطاء الطبية.",
+      "مسؤولية صاحب العمل عن تصرفات الموظف."
+    ],
+    "key_articles_rules": [
+      "Article 163: Any person who causes harm through fault is liable to compensate.",
+      "Article 174: Employer is liable for harm caused by employees during work.",
+      "Article 178: Owner of animal is liable for damage it causes.",
+      "Article 180: Joint tortfeasors share liability.",
+      "Article 172: Tort claims prescribe after 3 years from knowledge of damage."
+    ],
+    "notes_exceptions": [
+      "Contributory negligence of the victim can reduce the compensation amount.",
+      "Force majeure and victim's own fault can completely exempt the defendant."
+    ],
+    "english_keywords": [
+      "tort",
+      "negligence",
+      "liability",
+      "damages",
+      "compensation",
+      "personal injury",
+      "malpractice",
+      "wrongful act",
+      "civil wrong",
+      "vicarious liability"
+    ]
+  },
+  {
+    "title": "Civil Obligations",
+    "title_ar": "الالتزامات المدنية",
+    "category": "Civil-Egyptian-Law",
+    "arabic_keywords": [
+      "التزام",
+      "التزامات",
+      "الوفاء بالالتزام",
+      "إبراء الذمة",
+      "دين مدني"
+    ],
+    "description": "Covers duties arising from contracts, torts, and law under the Egyptian Civil Code.",
+    "description_ar": "يغطي الالتزامات الناشئة عن العقود والأخطاء المدنية والقانون وفق القانون المدني المصري.",
+    "examples_use_cases": [
+      "Liability for damages.",
+      "Contractual obligations enforcement.",
+      "Obligation to pay a debt."
+    ],
+    "examples_use_cases_ar": [
+      "المسؤولية عن الأضرار.",
+      "تنفيذ الالتزامات التعاقدية.",
+      "الالتزام بسداد الديون."
+    ],
+    "key_articles_rules": [
+      "Article 147: Obligation arises from contract or law.",
+      "Article 148: Damages must compensate actual loss.",
+      "Article 215: Debtor who delays performance is liable for damages."
+    ],
+    "notes_exceptions": [
+      "Force majeure can exempt from liability if it makes performance impossible."
+    ],
+    "english_keywords": [
+      "obligation",
+      "civil duty",
+      "debt",
+      "performance",
+      "discharge",
+      "breach",
+      "compensation",
+      "contractual duty",
+      "legal duty"
+    ]
+  },
+  {
+    "title": "Civil Procedures",
+    "title_ar": "الإجراءات المدنية",
+    "category": "Civil-Egyptian-Law",
+    "arabic_keywords": [
+      "دعوى مدنية",
+      "رفع دعوى",
+      "إجراءات التقاضي",
+      "قضية مدنية",
+      "محكمة مدنية",
+      "حكم مدني"
+    ],
+    "description": "Rules for filing and pursuing civil lawsuits in Egyptian courts.",
+    "description_ar": "قواعد رفع ومتابعة الدعاوى المدنية أمام المحاكم المصرية.",
+    "examples_use_cases": [
+      "Filing a property or contract claim.",
+      "Submitting evidence in civil court.",
+      "Appealing a civil court judgment."
+    ],
+    "examples_use_cases_ar": [
+      "رفع دعوى عقارية أو تعاقدية.",
+      "تقديم الأدلة في المحكمة المدنية.",
+      "الطعن في حكم مدني."
+    ],
+    "key_articles_rules": [
+      "Article 63: Civil suit filed by submitting a statement of claim to court.",
+      "Article 73: Defendant must be served notice within 3 days of filing.",
+      "Article 227: Civil claims prescribe after 15 years unless shorter period specified."
+    ],
+    "notes_exceptions": [
+      "Small claims (under EGP 100,000) may be handled by summary courts."
+    ],
+    "english_keywords": [
+      "civil lawsuit",
+      "litigation",
+      "court filing",
+      "claim",
+      "summons",
+      "evidence",
+      "appeal",
+      "judgment",
+      "civil court",
+      "statute of limitations"
+    ]
+  },
+  {
+    "title": "Personal Rights and Obligations",
+    "title_ar": "الحقوق الشخصية والالتزامات",
+    "category": "Civil-Egyptian-Law",
+    "arabic_keywords": [
+      "حقوق شخصية",
+      "الشرف",
+      "السمعة",
+      "الكرامة",
+      "الحرية الشخصية"
+    ],
+    "description": "Covers rights of individuals including honor, reputation, and personal freedom.",
+    "description_ar": "يغطي حقوق الأفراد بما في ذلك الشرف والسمعة والحرية الشخصية.",
+    "examples_use_cases": [
+      "Protection of honor and reputation (defamation cases).",
+      "Right to privacy and personal freedom.",
+      "Compensation for moral damages."
+    ],
+    "examples_use_cases_ar": [
+      "حماية الشرف والسمعة (قضايا التشهير).",
+      "الحق في الخصوصية والحرية الشخصية.",
+      "التعويض عن الأضرار المعنوية."
+    ],
+    "key_articles_rules": [
+      "Article 40: Every person has the right to protection of personal rights.",
+      "Article 50: Court may order publication of judgment as part of remedy.",
+      "Article 222: Moral damages compensable alongside material damages."
+    ],
+    "notes_exceptions": [],
+    "english_keywords": [
+      "personal rights",
+      "honor",
+      "reputation",
+      "dignity",
+      "privacy",
+      "defamation",
+      "moral damages",
+      "personal freedom",
+      "right to name"
+    ]
+  },
+  {
+    "title": "Succession Law",
+    "title_ar": "قانون التركات",
+    "category": "Civil-Egyptian-Law",
+    "arabic_keywords": [
+      "تركة",
+      "وفاة",
+      "وصية",
+      "خلف",
+      "وارث",
+      "إدارة التركة"
+    ],
+    "description": "Rules for inheritance and property transfer after death.",
+    "description_ar": "قواعد الميراث ونقل الممتلكات بعد الوفاة.",
+    "examples_use_cases": [
+      "Allocating estate among heirs.",
+      "Executing a will.",
+      "Challenging a disputed will."
+    ],
+    "examples_use_cases_ar": [
+      "تقسيم التركة بين الورثة.",
+      "تنفيذ الوصية.",
+      "الطعن في وصية متنازع عليها."
+    ],
+    "key_articles_rules": [
+      "Article 875: Non-Muslim does not inherit from Muslim estate.",
+      "Article 877: Murderer of the deceased cannot inherit.",
+      "Article 915: Will is limited to one-third of estate."
+    ],
+    "notes_exceptions": [],
+    "english_keywords": [
+      "succession",
+      "estate",
+      "inheritance",
+      "will",
+      "heir",
+      "probate",
+      "deceased",
+      "distribution of assets",
+      "testament",
+      "testate",
+      "intestate"
+    ]
+  },
+  {
+    "title": "Employment Contracts",
+    "title_ar": "عقود العمل",
+    "category": "Labor-Law",
+    "arabic_keywords": [
+      "عقد عمل",
+      "توظيف",
+      "عمل",
+      "موظف",
+      "صاحب عمل",
+      "عقد توظيف",
+      "فترة تجريبية"
+    ],
+    "description": "Legal requirements for contracts between employers and employees under Egyptian Labor Law No. 12/2003.",
+    "description_ar": "المتطلبات القانونية للعقود بين أصحاب العمل والموظفين وفق قانون العمل المصري رقم 12/2003.",
+    "examples_use_cases": [
+      "Written vs. verbal employment agreements.",
+      "Contract duration and probation periods.",
+      "Part-time and seasonal work contracts.",
+      "Non-compete clauses."
+    ],
+    "examples_use_cases_ar": [
+      "الاتفاقيات الوظيفية الكتابية مقابل الشفهية.",
+      "مدة العقد وفترات الاختبار.",
+      "عقود العمل الجزئي والموسمي.",
+      "بنود عدم المنافسة."
+    ],
+    "key_articles_rules": [
+      "Article 12: Employment contracts must be written in Arabic.",
+      "Article 20: Termination requires notice or compensation in lieu.",
+      "Article 35: Probation period cannot exceed 3 months.",
+      "Article 70: Non-compete clause cannot exceed 2 years after leaving."
+    ],
+    "notes_exceptions": [
+      "Foreign workers require a work permit from the Ministry of Manpower.",
+      "Domestic workers are covered by separate regulations."
+    ],
+    "english_keywords": [
+      "employment contract",
+      "job contract",
+      "hiring",
+      "employer",
+      "employee",
+      "probation period",
+      "non-compete",
+      "work agreement",
+      "termination clause",
+      "labor contract"
+    ]
+  },
+  {
+    "title": "Workers' Rights",
+    "title_ar": "حقوق العمال",
+    "category": "Labor-Law",
+    "arabic_keywords": [
+      "حقوق العمال",
+      "حقوق الموظفين",
+      "إجازة",
+      "راحة",
+      "ساعات عمل",
+      "حق العامل"
+    ],
+    "description": "Rights regarding wages, leave, benefits, and working conditions under Egyptian law.",
+    "description_ar": "حقوق تتعلق بالأجور والإجازات والمزايا وظروف العمل وفق القانون المصري.",
+    "examples_use_cases": [
+      "Annual leave and sick leave entitlements.",
+      "Overtime pay calculation.",
+      "Maternity and paternity leave.",
+      "Right to form or join a union."
+    ],
+    "examples_use_cases_ar": [
+      "حقوق الإجازة السنوية والمرضية.",
+      "حساب أجر العمل الإضافي.",
+      "إجازة الأمومة والأبوة.",
+      "الحق في تأسيس النقابات أو الانضمام إليها."
+    ],
+    "key_articles_rules": [
+      "Article 47: Minimum 21 days annual leave; 30 days after 10 years.",
+      "Article 51: Sick leave: 6 months paid, 6 months half-pay.",
+      "Article 88: Working hours: max 8 hours/day, 48 hours/week.",
+      "Article 96: Overtime rate: 135% on regular days, 200% on holidays."
+    ],
+    "notes_exceptions": [
+      "Managerial staff may have different working-hour rules.",
+      "Maternity leave: 90 days paid, available for first 3 births only."
+    ],
+    "english_keywords": [
+      "workers rights",
+      "employee rights",
+      "annual leave",
+      "sick leave",
+      "maternity leave",
+      "overtime",
+      "working hours",
+      "union",
+      "labor rights",
+      "benefits"
+    ]
+  },
+  {
+    "title": "Termination and Severance",
+    "title_ar": "إنهاء العقد والتعويض",
+    "category": "Labor-Law",
+    "arabic_keywords": [
+      "فصل",
+      "إنهاء عقد",
+      "استقالة",
+      "تعويض فصل",
+      "مكافأة نهاية خدمة",
+      "إشعار مسبق"
+    ],
+    "description": "Rules on dismissal, redundancy, resignation, and compensation under Egyptian Labor Law.",
+    "description_ar": "قواعد الفصل والتسريح والاستقالة والتعويض وفق قانون العمل المصري.",
+    "examples_use_cases": [
+      "Unfair dismissal claims.",
+      "Severance pay calculation based on years of service.",
+      "Resignation notice requirements.",
+      "Redundancy procedures."
+    ],
+    "examples_use_cases_ar": [
+      "ادعاءات الفصل التعسفي.",
+      "حساب مكافأة نهاية الخدمة.",
+      "متطلبات إشعار الاستقالة.",
+      "إجراءات التسريح."
+    ],
+    "key_articles_rules": [
+      "Article 120: Employer must give 2-month notice before termination.",
+      "Article 122: Unfair dismissal entitles employee to 2 months pay per year of service.",
+      "Article 123: Employee can resign with 1-month notice.",
+      "Article 124: End-of-service gratuity: 1 month salary per year worked."
+    ],
+    "notes_exceptions": [
+      "Gross misconduct allows immediate dismissal without notice or severance.",
+      "Resignation during probation requires no notice period."
+    ],
+    "english_keywords": [
+      "termination",
+      "dismissal",
+      "severance pay",
+      "redundancy",
+      "resignation",
+      "unfair dismissal",
+      "notice period",
+      "end of service",
+      "wrongful termination",
+      "layoff"
+    ]
+  },
+  {
+    "title": "Health and Safety Regulations",
+    "title_ar": "قواعد الصحة والسلامة المهنية",
+    "category": "Labor-Law",
+    "arabic_keywords": [
+      "سلامة مهنية",
+      "صحة وسلامة",
+      "حوادث عمل",
+      "إصابة عمل",
+      "بيئة عمل",
+      "معدات وقاية"
+    ],
+    "description": "Occupational safety standards and employer obligations under Egyptian law.",
+    "description_ar": "معايير السلامة المهنية والتزامات صاحب العمل وفق القانون المصري.",
+    "examples_use_cases": [
+      "Workplace safety inspections.",
+      "Employer obligations to provide protective equipment.",
+      "Compensation for work-related injuries."
+    ],
+    "examples_use_cases_ar": [
+      "تفتيش السلامة في مكان العمل.",
+      "التزامات صاحب العمل بتوفير معدات الحماية.",
+      "التعويض عن إصابات العمل."
+    ],
+    "key_articles_rules": [
+      "Article 208: Employers must provide a safe working environment.",
+      "Article 210: Employees must receive safety training.",
+      "Article 222: Work injuries compensated through social insurance."
+    ],
+    "notes_exceptions": [
+      "Failure to comply may result in workplace closure order."
+    ],
+    "english_keywords": [
+      "health and safety",
+      "occupational safety",
+      "workplace safety",
+      "work injury",
+      "protective equipment",
+      "safety training",
+      "accident at work",
+      "OSHA"
+    ]
+  },
+  {
+    "title": "Minimum Wage and Benefits",
+    "title_ar": "الحد الأدنى للأجور والمزايا",
+    "category": "Labor-Law",
+    "arabic_keywords": [
+      "حد أدنى للأجر",
+      "أجر",
+      "راتب",
+      "مكافأة",
+      "علاوة",
+      "تأمين صحي",
+      "تأمينات اجتماعية"
+    ],
+    "description": "Defines minimum wages, allowances, and mandatory benefits under Egyptian law.",
+    "description_ar": "يحدد الحد الأدنى للأجور والبدلات والمزايا الإلزامية وفق القانون المصري.",
+    "examples_use_cases": [
+      "Minimum wage compliance.",
+      "Calculating overtime and annual bonuses.",
+      "Pension and social insurance contributions."
+    ],
+    "examples_use_cases_ar": [
+      "الامتثال للحد الأدنى للأجر.",
+      "حساب الأجر الإضافي والمكافآت السنوية.",
+      "مساهمات التقاعد والتأمينات الاجتماعية."
+    ],
+    "key_articles_rules": [
+      "Decree 2023: National minimum wage is EGP 6,000/month for government; private sector varies.",
+      "Article 45: Benefits include health insurance via social insurance authority.",
+      "Article 50: Annual bonus minimum is 7% of basic wage after 1 year of service."
+    ],
+    "notes_exceptions": [
+      "Minimum wage is periodically updated by presidential decree.",
+      "Free zones and special economic zones may have different wage rules."
+    ],
+    "english_keywords": [
+      "minimum wage",
+      "salary",
+      "wage",
+      "bonus",
+      "allowance",
+      "social insurance",
+      "pension",
+      "health insurance",
+      "compensation",
+      "payroll"
+    ]
+  },
+  {
+    "title": "Labor Dispute Resolution",
+    "title_ar": "تسوية النزاعات العمالية",
+    "category": "Labor-Law",
+    "arabic_keywords": [
+      "نزاع عمالي",
+      "شكوى عمل",
+      "تسوية نزاع",
+      "مكتب العمل",
+      "تحكيم عمالي"
+    ],
+    "description": "Mechanisms for resolving conflicts between employer and employee in Egypt.",
+    "description_ar": "آليات حل النزاعات بين صاحب العمل والموظف في مصر.",
+    "examples_use_cases": [
+      "Filing a complaint at the Labor Office.",
+      "Arbitration and mediation options.",
+      "Taking unfair dismissal claims to court."
+    ],
+    "examples_use_cases_ar": [
+      "تقديم شكوى في مكتب العمل.",
+      "خيارات التحكيم والوساطة.",
+      "رفع دعاوى الفصل التعسفي أمام المحكمة."
+    ],
+    "key_articles_rules": [
+      "Article 68: Labor disputes must first be referred to the Labor Office.",
+      "Article 70: Mediation attempt mandatory before court proceedings.",
+      "Article 71: If unresolved in 21 days, case referred to labor court."
+    ],
+    "notes_exceptions": [
+      "Collective disputes follow different procedure involving Ministry of Manpower."
+    ],
+    "english_keywords": [
+      "labor dispute",
+      "work complaint",
+      "mediation",
+      "arbitration",
+      "labor office",
+      "unfair dismissal claim",
+      "grievance",
+      "collective dispute"
+    ]
+  },
+  {
+    "title": "Collective Bargaining",
+    "title_ar": "المفاوضة الجماعية",
+    "category": "Labor-Law",
+    "arabic_keywords": [
+      "نقابة",
+      "مفاوضة جماعية",
+      "اتفاقية جماعية",
+      "إضراب",
+      "حقوق نقابية"
+    ],
+    "description": "Legal process for negotiations between employers and trade unions in Egypt.",
+    "description_ar": "الإجراء القانوني للتفاوض بين أصحاب العمل والنقابات في مصر.",
+    "examples_use_cases": [
+      "Union negotiation for better wages.",
+      "Collective agreements binding on all employees.",
+      "Legal right to strike."
+    ],
+    "examples_use_cases_ar": [
+      "تفاوض النقابات على رفع الأجور.",
+      "الاتفاقيات الجماعية الملزمة لجميع الموظفين.",
+      "الحق القانوني في الإضراب."
+    ],
+    "key_articles_rules": [
+      "Article 152: Employers must recognize and negotiate with registered unions.",
+      "Article 155: Collective agreements are legally binding on all workers covered.",
+      "Article 192: Strike is legal only after mediation failure and 10-day notice."
+    ],
+    "notes_exceptions": [
+      "Workers in essential services (hospitals, utilities) have restricted strike rights."
+    ],
+    "english_keywords": [
+      "collective bargaining",
+      "trade union",
+      "strike",
+      "collective agreement",
+      "union rights",
+      "labor negotiation",
+      "workers union",
+      "industrial action"
+    ]
+  },
+  {
+    "title": "Commercial Contracts",
+    "title_ar": "العقود التجارية",
+    "category": "Commercial-Law",
+    "arabic_keywords": [
+      "عقد تجاري",
+      "عقود تجارية",
+      "صفقة",
+      "اتفاقية تجارية",
+      "تعاقد تجاري"
+    ],
+    "description": "Governs contracts in trade, business transactions, and commercial agreements under Egyptian Commercial Code.",
+    "description_ar": "يحكم العقود في التجارة والمعاملات التجارية وفق قانون التجارة المصري.",
+    "examples_use_cases": [
+      "Drafting supply contracts with suppliers.",
+      "Resolving breach of commercial contract.",
+      "Distribution and agency agreements."
+    ],
+    "examples_use_cases_ar": [
+      "صياغة عقود التوريد مع الموردين.",
+      "حل نزاعات الإخلال بالعقود التجارية.",
+      "اتفاقيات التوزيع والوكالة."
+    ],
+    "key_articles_rules": [
+      "Article 50: Contracts must respect public policy and be based on free consent.",
+      "Article 55: Breach allows claims for actual damages and lost profits.",
+      "Article 67: Commercial contracts can be proved by any means including witnesses."
+    ],
+    "notes_exceptions": [
+      "International trade contracts may be governed by separate rules or CISG."
+    ],
+    "english_keywords": [
+      "commercial contract",
+      "business agreement",
+      "trade contract",
+      "supply contract",
+      "distribution agreement",
+      "agency agreement",
+      "breach",
+      "commercial deal"
+    ]
+  },
+  {
+    "title": "Bankruptcy Law",
+    "title_ar": "قانون الإفلاس",
+    "category": "Commercial-Law",
+    "arabic_keywords": [
+      "إفلاس",
+      "الإفلاس",
+      "إعسار",
+      "تصفية ديون",
+      "دائنون",
+      "إعادة هيكلة"
+    ],
+    "description": "Regulations for insolvency, liquidation, and creditor protection under Egyptian law.",
+    "description_ar": "لوائح الإعسار والتصفية وحماية الدائنين وفق القانون المصري.",
+    "examples_use_cases": [
+      "Filing for bankruptcy protection.",
+      "Handling creditor claims in liquidation.",
+      "Business restructuring to avoid bankruptcy."
+    ],
+    "examples_use_cases_ar": [
+      "التقدم بطلب الإفلاس.",
+      "التعامل مع مطالبات الدائنين في التصفية.",
+      "إعادة هيكلة الشركة لتجنب الإفلاس."
+    ],
+    "key_articles_rules": [
+      "Article 195: Bankruptcy declared when trader cannot pay debts as they fall due.",
+      "Article 203: Court appoints a trustee to manage assets during bankruptcy.",
+      "Article 210: Secured creditors paid first from asset proceeds.",
+      "Law 11/2018: New restructuring law allows debt rescheduling without bankruptcy."
+    ],
+    "notes_exceptions": [
+      "Small businesses may follow simplified insolvency procedures.",
+      "Criminal bankruptcy applies if fraud is involved."
+    ],
+    "english_keywords": [
+      "bankruptcy",
+      "insolvency",
+      "liquidation",
+      "creditor",
+      "debtor",
+      "restructuring",
+      "debt relief",
+      "trustee",
+      "winding up",
+      "Chapter 11"
+    ]
+  },
+  {
+    "title": "E-Commerce Law",
+    "title_ar": "قانون التجارة الإلكترونية",
+    "category": "Commercial-Law",
+    "arabic_keywords": [
+      "تجارة إلكترونية",
+      "بيع أونلاين",
+      "متجر إلكتروني",
+      "دفع إلكتروني",
+      "عقد إلكتروني"
+    ],
+    "description": "Regulates online transactions, electronic contracts, and consumer protection in Egypt.",
+    "description_ar": "ينظم المعاملات الإلكترونية والعقود الرقمية وحماية المستهلك في مصر.",
+    "examples_use_cases": [
+      "Running an online store legally.",
+      "Electronic payment security requirements.",
+      "Consumer refund rights for online purchases."
+    ],
+    "examples_use_cases_ar": [
+      "تشغيل متجر إلكتروني بشكل قانوني.",
+      "متطلبات أمان الدفع الإلكتروني.",
+      "حقوق المستهلك في استرداد المدفوعات."
+    ],
+    "key_articles_rules": [
+      "Law 15/2004: Electronic signatures and transactions are legally valid.",
+      "Law 206/2020: E-commerce platforms must register with relevant authority.",
+      "Article 22: Consumer has 7-day right to return goods bought online.",
+      "Article 30: Platforms must clearly disclose prices, terms, and seller identity."
+    ],
+    "notes_exceptions": [
+      "Digital products (software, subscriptions) may not qualify for return policy.",
+      "Cross-border e-commerce subject to customs and import duties."
+    ],
+    "english_keywords": [
+      "e-commerce",
+      "online store",
+      "digital commerce",
+      "electronic contract",
+      "online payment",
+      "consumer rights",
+      "return policy",
+      "online transaction",
+      "digital platform"
+    ]
+  },
+  {
+    "title": "Company Formation",
+    "title_ar": "تأسيس الشركات",
+    "category": "Company-Law",
+    "arabic_keywords": [
+      "تأسيس شركة",
+      "إنشاء شركة",
+      "شركة ذات مسؤولية محدودة",
+      "شركة مساهمة",
+      "سجل تجاري",
+      "رأس مال"
+    ],
+    "description": "Rules for registering and operating companies in Egypt under Companies Law No. 159/1981.",
+    "description_ar": "قواعد تسجيل وتشغيل الشركات في مصر وفق قانون الشركات رقم 159/1981.",
+    "examples_use_cases": [
+      "Registering a Limited Liability Company (LLC).",
+      "Setting up a Joint-Stock Company (JSC).",
+      "Foreign company branch registration.",
+      "Free zone company setup."
+    ],
+    "examples_use_cases_ar": [
+      "تسجيل شركة ذات مسؤولية محدودة.",
+      "إنشاء شركة مساهمة.",
+      "تسجيل فرع لشركة أجنبية.",
+      "إنشاء شركة في المنطقة الحرة."
+    ],
+    "key_articles_rules": [
+      "Article 5: LLC minimum capital EGP 1,000; JSC minimum EGP 250,000.",
+      "Article 10: Registration with Commercial Registry and GAFI is required.",
+      "Article 15: Articles of association must be notarized.",
+      "Article 73: Foreign ownership up to 100% is allowed in most sectors."
+    ],
+    "notes_exceptions": [
+      "Certain sectors (media, agriculture) restrict foreign ownership.",
+      "Free zone companies enjoy tax exemptions but cannot sell in domestic market."
+    ],
+    "english_keywords": [
+      "company formation",
+      "incorporation",
+      "LLC",
+      "joint stock company",
+      "business registration",
+      "commercial registry",
+      "GAFI",
+      "articles of association",
+      "startup",
+      "foreign company"
+    ]
+  },
+  {
+    "title": "Shareholder Rights",
+    "title_ar": "حقوق المساهمين",
+    "category": "Company-Law",
+    "arabic_keywords": [
+      "مساهم",
+      "أسهم",
+      "حصة",
+      "ربح",
+      "توزيعات",
+      "حقوق مساهم",
+      "تصويت"
+    ],
+    "description": "Legal protection of shareholders' investments and voting rights in Egyptian companies.",
+    "description_ar": "الحماية القانونية لاستثمارات المساهمين وحقوق التصويت في الشركات المصرية.",
+    "examples_use_cases": [
+      "Right to receive dividends.",
+      "Right to inspect company financial records.",
+      "Voting on major company decisions."
+    ],
+    "examples_use_cases_ar": [
+      "الحق في تلقي الأرباح.",
+      "الحق في الاطلاع على السجلات المالية.",
+      "التصويت على القرارات الرئيسية للشركة."
+    ],
+    "key_articles_rules": [
+      "Article 30: Shareholders can inspect company accounts and minutes.",
+      "Article 35: Voting rights proportionate to shares owned.",
+      "Article 52: Minority shareholders (10%+) can call extraordinary general meeting.",
+      "Article 55: Dividends cannot exceed net profits after reserves."
+    ],
+    "notes_exceptions": [
+      "Preference shares may carry dividend rights but no voting rights."
+    ],
+    "english_keywords": [
+      "shareholder",
+      "shares",
+      "equity",
+      "dividends",
+      "voting rights",
+      "minority rights",
+      "general meeting",
+      "board of directors",
+      "stock",
+      "corporate governance"
+    ]
+  },
+  {
+    "title": "Freedom of Expression",
+    "title_ar": "حرية التعبير",
+    "category": "Civil-Rights",
+    "arabic_keywords": [
+      "حرية التعبير",
+      "تعبير",
+      "صحافة",
+      "نشر",
+      "رأي",
+      "انتقاد",
+      "حرية الصحافة"
+    ],
+    "description": "Guarantees the right to speak, write, and publish freely, subject to legal limits.",
+    "description_ar": "يكفل الحق في التحدث والكتابة والنشر بحرية مع مراعاة القيود القانونية.",
+    "examples_use_cases": [
+      "Publishing political criticism.",
+      "Journalism and press freedom.",
+      "Social media posts and online expression."
+    ],
+    "examples_use_cases_ar": [
+      "نشر النقد السياسي.",
+      "حرية الصحافة والإعلام.",
+      "منشورات وسائل التواصل الاجتماعي."
+    ],
+    "key_articles_rules": [
+      "Article 65 (Constitution 2014): Freedom of thought and opinion is guaranteed.",
+      "Article 70: Freedom of the press and printing is guaranteed.",
+      "Article 22 Penal Code: Limits exist for hate speech, incitement, and defamation."
+    ],
+    "notes_exceptions": [
+      "National security laws may restrict certain types of expression.",
+      "Publishing false news that disturbs public peace is criminalized."
+    ],
+    "english_keywords": [
+      "freedom of expression",
+      "free speech",
+      "press freedom",
+      "opinion",
+      "publication",
+      "journalism",
+      "censorship",
+      "defamation",
+      "social media",
+      "political criticism"
+    ]
+  },
+  {
+    "title": "Right to Privacy",
+    "title_ar": "الحق في الخصوصية",
+    "category": "Civil-Rights",
+    "arabic_keywords": [
+      "خصوصية",
+      "بيانات شخصية",
+      "تجسس",
+      "مراقبة",
+      "تسريب بيانات",
+      "حماية بيانات"
+    ],
+    "description": "Protects personal data, private life, and communications under Egyptian law.",
+    "description_ar": "يحمي البيانات الشخصية والحياة الخاصة والاتصالات وفق القانون المصري.",
+    "examples_use_cases": [
+      "Unauthorized surveillance or wiretapping.",
+      "Company data collection and storage.",
+      "Right to delete personal data."
+    ],
+    "examples_use_cases_ar": [
+      "المراقبة غير المصرح بها أو التنصت.",
+      "جمع الشركات للبيانات وتخزينها.",
+      "الحق في حذف البيانات الشخصية."
+    ],
+    "key_articles_rules": [
+      "Article 57 (Constitution): Private life is inviolable.",
+      "Law 151/2020: Personal Data Protection Law — collection requires consent.",
+      "Article 309 Penal Code: Violating private communications is a criminal offense."
+    ],
+    "notes_exceptions": [
+      "Government may collect data for security with judicial authorization.",
+      "Organizations must appoint a Data Protection Officer if processing large data."
+    ],
+    "english_keywords": [
+      "privacy",
+      "personal data",
+      "data protection",
+      "surveillance",
+      "wiretapping",
+      "GDPR",
+      "data breach",
+      "right to be forgotten",
+      "data collection",
+      "confidentiality"
+    ]
+  },
+  {
+    "title": "Right to Access Justice",
+    "title_ar": "الحق في التقاضي",
+    "category": "Civil-Rights",
+    "arabic_keywords": [
+      "حق التقاضي",
+      "لجوء للقضاء",
+      "مساعدة قانونية",
+      "عدالة",
+      "محكمة مجانية"
+    ],
+    "description": "Guarantees access to courts and legal remedies for all citizens.",
+    "description_ar": "يكفل حق المواطنين في اللجوء إلى القضاء والحصول على سبل الانتصاف القانونية.",
+    "examples_use_cases": [
+      "Filing a lawsuit without undue delay.",
+      "Legal aid for low-income individuals.",
+      "Right to an interpreter in court."
+    ],
+    "examples_use_cases_ar": [
+      "رفع دعوى قضائية دون تأخير.",
+      "المساعدة القانونية لمحدودي الدخل.",
+      "الحق في مترجم أمام المحكمة."
+    ],
+    "key_articles_rules": [
+      "Article 97 (Constitution): Right to litigation is inalienable.",
+      "Article 35: Legal assistance must be available to all citizens.",
+      "Law 17/1983: Egyptian Bar Association provides legal aid services."
+    ],
+    "notes_exceptions": [],
+    "english_keywords": [
+      "access to justice",
+      "legal aid",
+      "right to sue",
+      "court access",
+      "legal representation",
+      "fair trial",
+      "due process",
+      "interpreter",
+      "public defender"
+    ]
+  },
+  {
+    "title": "Anti-Discrimination Laws",
+    "title_ar": "قوانين مكافحة التمييز",
+    "category": "Civil-Rights",
+    "arabic_keywords": [
+      "تمييز",
+      "مكافحة التمييز",
+      "مساواة في العمل",
+      "عدل",
+      "تحيز"
+    ],
+    "description": "Protects individuals against discrimination in employment, services, and public life.",
+    "description_ar": "يحمي الأفراد من التمييز في التوظيف والخدمات والحياة العامة.",
+    "examples_use_cases": [
+      "Discrimination based on gender in the workplace.",
+      "Religious discrimination in hiring.",
+      "Disability access in public facilities."
+    ],
+    "examples_use_cases_ar": [
+      "التمييز على أساس الجنس في بيئة العمل.",
+      "التمييز الديني في التوظيف.",
+      "إمكانية وصول ذوي الإعاقة للمرافق العامة."
+    ],
+    "key_articles_rules": [
+      "Article 9 (Constitution): State ensures equality of opportunity.",
+      "Article 53: All citizens are equal without discrimination.",
+      "Article 40: Discriminatory practices in employment are punishable."
+    ],
+    "notes_exceptions": [
+      "Affirmative action programs for women and people with disabilities are allowed."
+    ],
+    "english_keywords": [
+      "discrimination",
+      "anti-discrimination",
+      "equal opportunity",
+      "gender equality",
+      "religious discrimination",
+      "disability rights",
+      "workplace equality",
+      "bias",
+      "prejudice"
+    ]
+  },
+  {
+    "title": "Protection of Vulnerable Groups",
+    "title_ar": "حماية الفئات الضعيفة",
+    "category": "Civil-Rights",
+    "arabic_keywords": [
+      "أطفال",
+      "مسنون",
+      "ذوو إعاقة",
+      "فئات ضعيفة",
+      "حماية اجتماعية"
+    ],
+    "description": "Special legal provisions for children, elderly, and persons with disabilities.",
+    "description_ar": "أحكام قانونية خاصة للأطفال وكبار السن وذوي الإعاقة.",
+    "examples_use_cases": [
+      "Rights of children in legal proceedings.",
+      "Disability accommodation in public buildings.",
+      "Social protection programs for the elderly."
+    ],
+    "examples_use_cases_ar": [
+      "حقوق الأطفال في الإجراءات القانونية.",
+      "توفير التسهيلات لذوي الإعاقة في المباني العامة.",
+      "برامج الحماية الاجتماعية لكبار السن."
+    ],
+    "key_articles_rules": [
+      "Law 126/2008: Child Law — comprehensive rights and protection.",
+      "Law 10/2018: Rights of Persons with Disabilities.",
+      "Article 45 Constitution: State obligated to protect rights of vulnerable groups."
+    ],
+    "notes_exceptions": [],
+    "english_keywords": [
+      "vulnerable groups",
+      "children rights",
+      "elderly rights",
+      "disability rights",
+      "social protection",
+      "child protection",
+      "special needs",
+      "welfare"
+    ]
+  },
+  {
+    "title": "Criminal Law - General Provisions",
+    "title_ar": "قانون العقوبات - الأحكام العامة",
+    "category": "Criminal-Law",
+    "arabic_keywords": [
+      "جريمة",
+      "عقوبة",
+      "جنحة",
+      "جناية",
+      "مخالفة",
+      "قانون العقوبات",
+      "اتهام",
+      "براءة",
+      "سجن",
+      "غرامة"
+    ],
+    "description": "General principles of criminal liability, types of crimes, and penalties under Egyptian Penal Code.",
+    "description_ar": "المبادئ العامة للمسؤولية الجنائية وأنواع الجرائم والعقوبات وفق قانون العقوبات المصري.",
+    "examples_use_cases": [
+      "Felonies (جنايات), misdemeanors (جنح), and infractions (مخالفات).",
+      "Criminal intent and negligence.",
+      "Defenses: self-defense, insanity, coercion."
+    ],
+    "examples_use_cases_ar": [
+      "الجنايات والجنح والمخالفات.",
+      "القصد الجنائي والإهمال.",
+      "الدفاع الشرعي والجنون والإكراه."
+    ],
+    "key_articles_rules": [
+      "Article 1: No crime and no penalty without a law (legality principle).",
+      "Article 60: Self-defense is a complete justification if proportionate.",
+      "Article 62: Insanity at time of act negates criminal responsibility.",
+      "Penal Code classifies crimes into: جنايات (felonies), جنح (misdemeanors), مخالفات (infractions)."
+    ],
+    "notes_exceptions": [
+      "Juvenile offenders (under 18) are tried under Child Law No. 126/2008.",
+      "Statute of limitations: felony 10 years, misdemeanor 3 years, infraction 1 year."
+    ],
+    "english_keywords": [
+      "criminal law",
+      "crime",
+      "felony",
+      "misdemeanor",
+      "infraction",
+      "penalty",
+      "criminal liability",
+      "self-defense",
+      "insanity defense",
+      "criminal intent",
+      "prosecution"
+    ]
+  },
+  {
+    "title": "Theft and Fraud",
+    "title_ar": "السرقة والاحتيال",
+    "category": "Criminal-Law",
+    "arabic_keywords": [
+      "سرقة",
+      "نشل",
+      "احتيال",
+      "نصب",
+      "تزوير",
+      "اختلاس",
+      "غش"
+    ],
+    "description": "Criminal penalties for theft, fraud, forgery, and embezzlement under Egyptian Penal Code.",
+    "description_ar": "العقوبات الجنائية للسرقة والاحتيال والتزوير والاختلاس وفق قانون العقوبات المصري.",
+    "examples_use_cases": [
+      "Shoplifting and armed robbery.",
+      "Online fraud and phishing.",
+      "Document forgery.",
+      "Embezzlement of public funds."
+    ],
+    "examples_use_cases_ar": [
+      "سرقة المتاجر والسطو المسلح.",
+      "الاحتيال الإلكتروني والتصيد الاحتيالي.",
+      "تزوير المستندات.",
+      "اختلاس الأموال العامة."
+    ],
+    "key_articles_rules": [
+      "Article 311: Simple theft punishable by imprisonment 3 months to 3 years.",
+      "Article 314: Armed robbery or theft by night: 3 to 7 years hard labor.",
+      "Article 336: Fraud (obtaining property by deception): 3 months to 3 years.",
+      "Article 211: Forgery of official documents: up to life imprisonment."
+    ],
+    "notes_exceptions": [
+      "Theft between spouses or close relatives may be exempt from punishment.",
+      "Returning stolen goods voluntarily may reduce sentence."
+    ],
+    "english_keywords": [
+      "theft",
+      "robbery",
+      "fraud",
+      "embezzlement",
+      "forgery",
+      "shoplifting",
+      "scam",
+      "phishing",
+      "counterfeiting",
+      "money laundering",
+      "financial crime"
+    ]
+  },
+  {
+    "title": "Assault and Battery",
+    "title_ar": "الاعتداء والضرب",
+    "category": "Criminal-Law",
+    "arabic_keywords": [
+      "اعتداء",
+      "ضرب",
+      "إيذاء",
+      "عنف جسدي",
+      "جرح",
+      "تشويه",
+      "قتل"
+    ],
+    "description": "Criminal penalties for assault, bodily harm, and homicide under Egyptian Penal Code.",
+    "description_ar": "العقوبات الجنائية للاعتداء والإيذاء الجسدي والقتل وفق قانون العقوبات المصري.",
+    "examples_use_cases": [
+      "Simple assault and battery.",
+      "Grievous bodily harm.",
+      "Manslaughter and murder charges."
+    ],
+    "examples_use_cases_ar": [
+      "الاعتداء البسيط والضرب.",
+      "الإيذاء الجسيم.",
+      "القتل الخطأ وتهم القتل العمد."
+    ],
+    "key_articles_rules": [
+      "Article 241: Simple battery: up to 1 year or fine.",
+      "Article 242: Battery resulting in illness: 1 to 5 years.",
+      "Article 234: Premeditated murder: death penalty or life imprisonment.",
+      "Article 238: Manslaughter (unintentional killing): 1 to 5 years."
+    ],
+    "notes_exceptions": [
+      "Self-defense is a complete defense if force was proportionate.",
+      "Honor killings do not receive legal mitigation under Egyptian law as of 2017."
+    ],
+    "english_keywords": [
+      "assault",
+      "battery",
+      "bodily harm",
+      "homicide",
+      "murder",
+      "manslaughter",
+      "grievous harm",
+      "physical violence",
+      "premeditated",
+      "criminal assault"
+    ]
+  },
+  {
+    "title": "Tax Law",
+    "title_ar": "قانون الضرائب",
+    "category": "Tax-Law",
+    "arabic_keywords": [
+      "ضريبة",
+      "ضرائب",
+      "ضريبة دخل",
+      "ضريبة مبيعات",
+      "ضريبة قيمة مضافة",
+      "إقرار ضريبي",
+      "مصلحة الضرائب"
+    ],
+    "description": "Egyptian income tax, VAT, and corporate tax rules under Income Tax Law No. 91/2005.",
+    "description_ar": "قواعد ضريبة الدخل وضريبة القيمة المضافة وضريبة الشركات وفق قانون الضريبة على الدخل المصري رقم 91/2005.",
+    "examples_use_cases": [
+      "Filing annual income tax returns.",
+      "Corporate tax rate for Egyptian companies.",
+      "VAT registration and filing.",
+      "Tax exemptions for startups and NGOs."
+    ],
+    "examples_use_cases_ar": [
+      "تقديم الإقرار الضريبي السنوي.",
+      "معدل ضريبة الشركات للشركات المصرية.",
+      "التسجيل في ضريبة القيمة المضافة وتقديم الإقرارات.",
+      "الإعفاءات الضريبية للشركات الناشئة والمنظمات غير الحكومية."
+    ],
+    "key_articles_rules": [
+      "Article 8: Corporate income tax rate is 22.5% on net profit.",
+      "Article 13: Individuals taxed on progressive scale from 0% to 27.5%.",
+      "VAT Law 67/2016: Standard VAT rate is 14%.",
+      "Article 50: Tax returns must be filed within 4 months of financial year end.",
+      "Article 87: Penalties for late filing: 2% per month up to 20% of tax due."
+    ],
+    "notes_exceptions": [
+      "Free zone companies are exempt from income and VAT taxes.",
+      "Dividends paid to foreign shareholders subject to 10% withholding tax.",
+      "Small businesses under EGP 500,000 turnover pay simplified tax."
+    ],
+    "english_keywords": [
+      "tax",
+      "income tax",
+      "VAT",
+      "corporate tax",
+      "tax return",
+      "tax authority",
+      "tax exemption",
+      "tax filing",
+      "withholding tax",
+      "tax deduction",
+      "tax compliance"
+    ]
+  },
+  {
+    "title": "Real Estate and Housing Law",
+    "title_ar": "قانون العقارات والإسكان",
+    "category": "Real-Estate-Law",
+    "arabic_keywords": [
+      "عقار",
+      "شقة",
+      "إيجار",
+      "إيجار قديم",
+      "إيجار جديد",
+      "بيع شقة",
+      "تمليك",
+      "رهن عقاري",
+      "وحدة سكنية"
+    ],
+    "description": "Rules governing real estate ownership, rental, mortgages, and housing disputes in Egypt.",
+    "description_ar": "قواعد تحكم ملكية العقارات والإيجار والرهن العقاري ونزاعات الإسكان في مصر.",
+    "examples_use_cases": [
+      "Buying or selling an apartment.",
+      "Old rent law disputes (Qanoun al-Igar al-Qadim).",
+      "New lease agreements and tenant rights.",
+      "Mortgage registration and foreclosure."
+    ],
+    "examples_use_cases_ar": [
+      "شراء أو بيع شقة.",
+      "نزاعات قانون الإيجار القديم.",
+      "عقود الإيجار الجديدة وحقوق المستأجر.",
+      "تسجيل الرهن العقاري والتنفيذ عليه."
+    ],
+    "key_articles_rules": [
+      "Law 49/1977: Old rent law — controls rent for pre-1996 contracts.",
+      "Law 4/1996: New rent law — free market rents for contracts after 1996.",
+      "Article 590 Civil Code: Tenant must maintain property in good condition.",
+      "Article 601: Landlord must make major repairs.",
+      "Law 114/1946: Real estate must be registered to be legally enforceable."
+    ],
+    "notes_exceptions": [
+      "Old rent tenants have strong legal protection; eviction is extremely difficult.",
+      "Agricultural land cannot be converted to residential use without permit."
+    ],
+    "english_keywords": [
+      "real estate",
+      "housing",
+      "apartment",
+      "rent",
+      "old rent law",
+      "new rent law",
+      "tenant",
+      "landlord",
+      "mortgage",
+      "foreclosure",
+      "property registration",
+      "eviction"
+    ]
+  },
+  {
+    "title": "Intellectual Property Law",
+    "title_ar": "قانون الملكية الفكرية",
+    "category": "Intellectual-Property",
+    "arabic_keywords": [
+      "ملكية فكرية",
+      "حقوق نشر",
+      "براءة اختراع",
+      "علامة تجارية",
+      "حق المؤلف",
+      "قرصنة"
+    ],
+    "description": "Protection of copyrights, trademarks, patents, and trade secrets under Egyptian IP Law No. 82/2002.",
+    "description_ar": "حماية حقوق النشر والعلامات التجارية وبراءات الاختراع والأسرار التجارية وفق قانون الملكية الفكرية المصري رقم 82/2002.",
+    "examples_use_cases": [
+      "Registering a trademark in Egypt.",
+      "Copyright protection for books, music, and software.",
+      "Patent registration for inventions.",
+      "Fighting piracy and counterfeiting."
+    ],
+    "examples_use_cases_ar": [
+      "تسجيل علامة تجارية في مصر.",
+      "حماية حقوق النشر للكتب والموسيقى والبرمجيات.",
+      "تسجيل براءة الاختراع.",
+      "مكافحة القرصنة والتزوير."
+    ],
+    "key_articles_rules": [
+      "Article 138: Copyright protection lasts author's lifetime plus 50 years.",
+      "Article 3: Trademarks must be registered with ITDA to be protected.",
+      "Article 23: Patent protection lasts 20 years from filing date.",
+      "Article 113: Infringement carries fines and possible imprisonment."
+    ],
+    "notes_exceptions": [
+      "Ideas are not protected — only expression of ideas.",
+      "Government works may not be protected by copyright."
+    ],
+    "english_keywords": [
+      "intellectual property",
+      "copyright",
+      "trademark",
+      "patent",
+      "trade secret",
+      "piracy",
+      "counterfeiting",
+      "IP rights",
+      "licensing",
+      "IP registration",
+      "infringement"
+    ]
+  },
+  {
+    "title": "Legal Terms and Definitions",
+    "title_ar": "المصطلحات القانونية",
+    "category": "General-Legal",
+    "arabic_keywords": [
+      "مصطلح قانوني",
+      "تعريف قانوني",
+      "مدعي",
+      "مدعى عليه",
+      "مدعٍ",
+      "حكم",
+      "استئناف",
+      "تحكيم",
+      "وساطة"
+    ],
+    "description": "Definitions of commonly used legal terms in Egyptian law.",
+    "description_ar": "تعريفات المصطلحات القانونية الشائعة في القانون المصري.",
+    "examples_use_cases": [
+      "Plaintiff (المدعي), Defendant (المدعى عليه).",
+      "Arbitration (التحكيم), Injunction (الأمر القضائي).",
+      "Appeal (الاستئناف), Cassation (النقض)."
+    ],
+    "examples_use_cases_ar": [
+      "المدعي والمدعى عليه.",
+      "التحكيم والأمر القضائي.",
+      "الاستئناف والنقض."
+    ],
+    "key_articles_rules": [
+      "Provides reference to match queries to the correct area of law."
+    ],
+    "notes_exceptions": [],
+    "english_keywords": [
+      "plaintiff",
+      "defendant",
+      "arbitration",
+      "injunction",
+      "appeal",
+      "cassation",
+      "litigation",
+      "judgment",
+      "legal terms",
+      "verdict",
+      "summons",
+      "subpoena"
+    ]
+  },
+  {
+    "title": "Arbitration and Mediation",
+    "title_ar": "التحكيم والوساطة",
+    "category": "General-Legal",
+    "arabic_keywords": [
+      "تحكيم",
+      "وساطة",
+      "حل بديل للنزاعات",
+      "هيئة تحكيم",
+      "اتفاقية تحكيم"
+    ],
+    "description": "Alternative dispute resolution methods available under Egyptian Arbitration Law No. 27/1994.",
+    "description_ar": "وسائل حل النزاعات البديلة المتاحة وفق قانون التحكيم المصري رقم 27/1994.",
+    "examples_use_cases": [
+      "Commercial arbitration instead of court litigation.",
+      "International arbitration for cross-border disputes.",
+      "Mediation in family and labor disputes."
+    ],
+    "examples_use_cases_ar": [
+      "التحكيم التجاري بديلاً عن التقاضي.",
+      "التحكيم الدولي في النزاعات العابرة للحدود.",
+      "الوساطة في النزاعات الأسرية والعمالية."
+    ],
+    "key_articles_rules": [
+      "Article 10: Arbitration agreement must be in writing.",
+      "Article 45: Arbitral award is final and enforceable like a court judgment.",
+      "Article 53: Award may be annulled if it violates public order."
+    ],
+    "notes_exceptions": [
+      "Consumer disputes can be arbitrated only if consumer consented after dispute arose.",
+      "Cairo Regional Centre for International Commercial Arbitration (CRCICA) is Egypt's main arbitration body."
+    ],
+    "english_keywords": [
+      "arbitration",
+      "mediation",
+      "alternative dispute resolution",
+      "ADR",
+      "arbitral award",
+      "arbitration agreement",
+      "settlement",
+      "conciliation",
+      "CRCICA",
+      "international arbitration"
+    ]
+  }
+]
